@@ -1,0 +1,2 @@
+-- No Lean theorem or proof was included.
+-- Please paste the actual Proof.lean contents, including the theorem statement and proof.
